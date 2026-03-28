@@ -1,0 +1,22 @@
+{
+  "name": "vpython-high",
+  "title": "vpython_lesson",
+  "author": "김수진",
+  "description": "본 과정은 2026년 4월 4일부터 4월 25일까지 매주 토요일 3차시씩 진행되는 고등부 대상 교육과정입니다. Web VPython(Glowscript)을 활용하여 3D 객체 제어, 벡터의 이해, 물리 시뮬레이션 및 스네이크 게임 제작을 단계별로 학습하며 최종적으로 팀별 프로젝트를 수행합니다.",
+  "claude_model": "claude-sonnet-4-20250514",
+  "settings": {
+    "batch_generation_enabled": true,
+    "auto_save": true,
+    "max_tokens": 16000,
+    "temperature": 1
+  },
+  "deployment": {
+    "auto_commit": false,
+    "auto_deploy": false,
+    "build_docx": true,
+    "build_website": true
+  },
+  "created_at": "2026-03-28T05:49:44.849Z",
+  "updated_at": "2026-03-28T06:54:00.416Z",
+  "target_audience": ""
+}

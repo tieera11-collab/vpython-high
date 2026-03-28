@@ -1,0 +1,97 @@
+site_name: "Web VPython을 활용한 창의 융합 3D 시뮬레이션"
+site_description: "AI와 대화하며 코드를 이해하고, 비판적으로 검증하며, 물리 세계를 3D로 시뮬레이션하는 4주(12차시) 실습 워크북입니다. 바이브 코딩과 프롬프트 리터러시를 단계적으로 성장시키며, 최종적으로 팀 프로젝트를 통해 창의 융합 역량을 완성합니다."
+site_author: Created with EduFlow
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: "다크 모드로 전환"
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: "라이트 모드로 전환"
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang:
+        - ko
+        - en
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_div_format
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - def_list
+
+extra_javascript:
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - javascripts/title-link.js
+
+extra_css:
+  - stylesheets/custom.css
+
+docs_dir: docs
+site_dir: site
+
+nav:
+  - Home: index.md
+  - "Part 1 - 1주차 — 환경 세팅 + 3D 객체 + 벡터 이해":
+    - "첫 만남 — Glowscript 환경 세팅과 나의 첫 3D 객체": chapter01.md
+    - "3D 객체 자유자재로 — 위치, 크기, 색상 제어": chapter02.md
+    - "벡터의 세계로 — 위치 벡터와 3D 공간 탐험": chapter03.md
+  - "Part 2 - 2주차 — 반복문/조건문 + 충돌 시뮬레이션":
+    - "움직여라! — 반복문으로 만드는 첫 애니메이션": chapter04.md
+    - "벽에서 튕겨라! — 조건문과 충돌 시뮬레이션": chapter05.md
+    - "내가 조종한다! — 키보드 제어와 속도 벡터 심화": chapter06.md
+  - "Part 3 - 3주차 — 스네이크 게임 알고리즘 분석 + 제작":
+    - "스네이크 게임 해부 — 알고리즘 구조 분석": chapter07.md
+    - "스네이크 게임 조립 — 골격 코드 채우기 실습": chapter08.md
+    - "스네이크 게임 업그레이드 — 3D 입체감과 기능 확장": chapter09.md
+  - "Part 4 - 4주차 — 팀 프로젝트 기획 + 고도화 + 발표":
+    - "프로젝트 설계 — 팀 기획과 설계 수준 프롬프트": chapter10.md
+    - "프로젝트 구현 — 코드 통합과 디버깅": chapter11.md
+    - "프로젝트 발표 — 시연, 동료 피드백, 회고": chapter12.md
